@@ -2,239 +2,248 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f4f4f2">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff8fa">
 <title>MURCIE — YEARBOOK 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f4f2;--paper:#fff;--soft:#f0f0ee;--line:#e5e5e3;--ink:#222;--muted:#929292;--black:#090909;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;--r:15px}
+:root{--bg:#fff8fa;--paper:#fff;--soft:#fff0f4;--line:#f0dfe4;--ink:#292326;--muted:#95878c;--accent:#cf8296;--accent-dark:#a85f74;--accent-pale:#f8e6eb;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--r:17px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
-.sidebar{position:fixed;inset:0 auto 0 0;width:220px;padding:22px 14px 16px;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:10;overflow:auto}
-.brand{padding:0 10px 18px;border-bottom:1px solid var(--line)}.brand strong{font:700 27px/1 var(--serif);letter-spacing:.08em}.brand small{display:block;margin-top:7px;color:var(--muted);font-size:9px;letter-spacing:.2em}
-.nav{padding-top:12px}.nav-label{margin:14px 10px 5px;color:var(--muted);font-size:9px;font-weight:bold;letter-spacing:.15em}
-.nav button{width:100%;display:flex;gap:10px;align-items:center;border:0;background:transparent;border-radius:8px;padding:8px 10px;text-align:left;color:#555;font-size:12px}
-.nav button:hover,.nav button.active{background:#f0f0ee;color:#090909}.nav-icon{width:17px;text-align:center}
-.side-foot{margin-top:auto;padding:14px 10px 0;border-top:1px solid var(--line);color:var(--muted);font-size:10px}
-main{max-width:1500px;margin-left:220px;padding:27px clamp(16px,4vw,52px) 55px}
+.sidebar{position:fixed;inset:0 auto 0 0;width:226px;padding:22px 14px 15px;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:10;overflow:auto}
+.brand{padding:0 10px 18px;border-bottom:1px solid var(--line)}.brand strong{font:700 28px/1 var(--serif);letter-spacing:.07em}.brand small{display:block;margin-top:6px;color:var(--muted);font-size:9px;letter-spacing:.2em}
+.nav{padding-top:10px}.nav-label{margin:13px 10px 5px;color:#ad989f;font-size:9px;font-weight:700;letter-spacing:.15em}
+.nav button{width:100%;display:flex;gap:10px;align-items:center;border:0;background:transparent;border-radius:10px;padding:8px 10px;text-align:left;color:#665a5f;font-size:12px}
+.nav button:hover,.nav button.active{background:var(--accent-pale);color:var(--accent-dark)}.nav-icon{width:17px;text-align:center}
+.side-foot{margin-top:auto;padding:13px 10px 0;border-top:1px solid var(--line);color:var(--muted);font-size:10px}
+main{max-width:1500px;margin-left:226px;padding:27px clamp(16px,4vw,54px) 55px}
 .mobile-head,.bottom{display:none}.view{display:none}.view.active{display:block}
-.topline{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin-bottom:21px}
-.eyebrow{color:#777;font-size:9px;font-weight:bold;letter-spacing:.16em}
+.topline{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin-bottom:20px}
+.eyebrow{color:#a0707f;font-size:9px;font-weight:700;letter-spacing:.16em}
 h1{font:700 clamp(34px,4vw,52px)/1.1 var(--serif);margin:5px 0;letter-spacing:-.03em}
-.subtitle,.hint{color:var(--muted);font-size:12px}.date-chip{border:1px solid var(--line);border-radius:30px;padding:9px 13px;background:#fff;color:#777;font-size:10px;white-space:nowrap}
-.banner{min-height:140px;padding:24px 28px;margin-bottom:15px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(100deg,#fff 62%,#ededeb);position:relative;overflow:hidden}
-.banner h2{font:700 clamp(22px,3vw,31px)/1.2 var(--serif);margin:7px 0}.banner p{margin:5px 0;color:#777;font-size:12px}
-.banner-art{position:absolute;right:30px;bottom:0;width:210px;height:112px;border-bottom:1px solid #777;opacity:.35}
-.banner-art:before{content:"";position:absolute;right:40px;top:5px;width:76px;height:100px;border:1px solid #555;border-radius:44px 44px 0 0;background:linear-gradient(#e6e6e4 0 53%,#fff 53%)}
-.banner-art:after{content:"";position:absolute;right:0;bottom:0;width:200px;height:30px;background:#d7d7d4;border-top:1px solid #777}
+.subtitle,.hint{color:var(--muted);font-size:12px}.date-chip{border:1px solid var(--line);border-radius:30px;padding:9px 13px;background:#fff;color:#83747a;font-size:10px;white-space:nowrap}
+.banner{min-height:144px;padding:24px 28px;margin-bottom:15px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(105deg,#fff 55%,#f8e8ec);position:relative;overflow:hidden}
+.banner h2{font:700 clamp(22px,3vw,31px)/1.2 var(--serif);margin:7px 0}.banner p{margin:5px 0;color:#82767a;font-size:12px}
+.banner-art{position:absolute;right:27px;bottom:0;width:210px;height:112px;border-bottom:1px solid #bb8997;opacity:.48}
+.banner-art:before{content:"";position:absolute;right:42px;top:5px;width:76px;height:100px;border:1px solid #ad7483;border-radius:44px 44px 0 0;background:linear-gradient(#f3d9e0 0 53%,#fff 53%)}
+.banner-art:after{content:"";position:absolute;right:0;bottom:0;width:200px;height:30px;background:#ecd2c7;border-top:1px solid #ad7483}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:13px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:17px;min-width:0}
 .s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:span 12}
 .card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
 .card-title{font:700 20px/1.2 var(--serif);margin:0}.hint{font-size:10px;margin-top:4px}
-.pill{border-radius:20px;padding:4px 8px;background:#f0f0ee;color:#666;font-size:10px}
-.btn,.primary,.icon-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 12px;font-size:12px}
-.btn:hover,.icon-btn:hover{background:var(--soft)}.primary{background:var(--black);color:#fff;border-color:var(--black)}.primary:hover{background:#333}.icon-btn{width:35px;height:35px;padding:0;font-size:18px}
-.task-list{display:grid}.task-row{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #f0f0ee}.task-row:last-child{border-bottom:0}
-.check{width:20px;height:20px;border-radius:50%;border:1px solid #c9c9c6;background:#fff;display:grid;place-items:center;flex:0 0 20px;padding:0}
-.check.done{background:#222;color:#fff;border-color:#222}.task-text{flex:1;overflow-wrap:anywhere}.task-text.done{text-decoration:line-through;color:#999}
-.del{border:0;background:none;color:#888;font-size:18px}.form-row{display:flex;gap:8px;margin-top:10px}
-.form-row input,.form-row select,.field{width:100%;min-width:0;border:1px solid var(--line);border-radius:8px;padding:10px;background:#fff;outline:none}
+.pill{border-radius:20px;padding:4px 8px;background:var(--accent-pale);color:var(--accent-dark);font-size:10px}
+.btn,.primary,.icon-btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;font-size:12px}
+.btn:hover,.icon-btn:hover{background:var(--soft)}.primary{background:var(--accent-dark);color:#fff;border-color:var(--accent-dark)}.primary:hover{background:#914f63}.icon-btn{width:35px;height:35px;padding:0;font-size:18px}
+.task-list{display:grid}.task-row{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #f5ecef}.task-row:last-child{border-bottom:0}
+.check{width:20px;height:20px;border-radius:50%;border:1px solid #dfcbd1;background:#fff;display:grid;place-items:center;flex:0 0 20px;padding:0}
+.check.done{background:var(--accent);color:#fff;border-color:var(--accent)}.task-text{flex:1;overflow-wrap:anywhere}.task-text.done{text-decoration:line-through;color:#aa9da1}
+.del{border:0;background:none;color:#a28b92;font-size:18px}.form-row{display:flex;gap:8px;margin-top:10px}
+.form-row input,.form-row select,.field{width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;padding:10px;background:#fff;outline:none}
 textarea{resize:vertical;min-height:88px;width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:#fff;outline:none}
-input:focus,select:focus,textarea:focus{border-color:#888}.week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
-.day{text-align:center;padding:8px 2px;border:1px solid transparent;border-radius:9px}.day.today{background:#f0f0ee;border-color:#ddd}.day b{display:block;font:700 17px var(--serif)}.day small{color:#888;font-size:9px}
-.habit-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #eee}.habit-row:last-child{border:0}
-.progress{height:5px;border-radius:9px;background:#e9e9e7;overflow:hidden}.progress span{height:100%;display:block;background:#444}
-.empty{padding:15px 5px;color:#929292;text-align:center;font-size:12px}
-.score-wrap{display:flex;align-items:center;gap:17px}.ring{width:90px;height:90px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;background:conic-gradient(#444 var(--pct),#ececea 0);position:relative}
-.ring:before{content:"";position:absolute;inset:7px;background:#fff;border-radius:50%}.ring strong{z-index:1;font:700 26px var(--serif)}.ring small{display:block;text-align:center;font:10px var(--sans);color:#888}
-.section-title{font:700 37px/1.1 var(--serif);margin:4px 0 18px}.record{border:1px solid var(--line);border-radius:11px;padding:12px;margin:9px 0;background:#fff}
-.record-top{display:flex;justify-content:space-between;gap:10px}.record-title{font-weight:bold}.record-meta{color:#777;font-size:11px;margin-top:5px}.record-actions{display:flex;gap:5px}
-.table-wrap{overflow:auto}.modal-backdrop{position:fixed;inset:0;background:#0006;display:none;align-items:center;justify-content:center;padding:14px;z-index:30}
-.modal-backdrop.open{display:flex}.modal{width:min(620px,100%);max-height:90vh;overflow:auto;padding:19px;background:#fff;border-radius:14px}
+input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{text-align:center;padding:8px 2px;border:1px solid transparent;border-radius:10px;cursor:pointer}
+.day:hover,.day.today{background:var(--accent-pale);border-color:#efd4dd}.day b{display:block;font:700 17px var(--serif)}.day small{color:#9b858d;font-size:9px}
+.habit-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #f5ecef}.habit-row:last-child{border:0}
+.progress{height:6px;border-radius:9px;background:#f3e9ec;overflow:hidden}.progress span{height:100%;display:block;background:var(--accent)}
+.empty{padding:15px 5px;color:var(--muted);text-align:center;font-size:12px}
+.score-wrap{display:flex;align-items:center;gap:17px}.ring{width:90px;height:90px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;background:conic-gradient(var(--accent) var(--pct),#f3e9ec 0);position:relative}
+.ring:before{content:"";position:absolute;inset:7px;background:#fff;border-radius:50%}.ring strong{z-index:1;font:700 26px var(--serif)}.ring small{display:block;text-align:center;font:10px var(--sans);color:#97878d}
+.section-title{font:700 37px/1.1 var(--serif);margin:4px 0 18px}.record{border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0;background:#fff}
+.record-top{display:flex;justify-content:space-between;gap:10px}.record-title{font-weight:700}.record-meta{color:#84777c;font-size:11px;margin-top:5px}.record-actions{display:flex;gap:5px}
+.subject-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.subject-tab{border:1px solid var(--line);border-radius:20px;background:#fff;padding:7px 11px;font-size:11px}.subject-tab.active{background:var(--accent-pale);border-color:#edcbd5;color:var(--accent-dark)}
+.water-cups{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0}.water-cup{width:34px;height:42px;border:1px solid #d8b9c4;border-radius:5px 5px 10px 10px;background:linear-gradient(to top,#e9b9c8 var(--fill),#fff var(--fill));cursor:pointer}
+.water-cup:hover{border-color:var(--accent)}.saving{display:flex;gap:8px;align-items:center}.saving input{max-width:120px}
+.modal-backdrop{position:fixed;inset:0;background:#291b2055;display:none;align-items:center;justify-content:center;padding:14px;z-index:30}
+.modal-backdrop.open{display:flex}.modal{width:min(620px,100%);max-height:90vh;overflow:auto;padding:19px;background:#fff;border-radius:15px;border:1px solid var(--line)}
 .modal h2{font:700 23px var(--serif);margin:0 0 13px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.form-grid label{display:grid;gap:5px;color:#666;font-size:11px}.form-grid .full{grid-column:1/-1}
+.form-grid label{display:grid;gap:5px;color:#766970;font-size:11px}.form-grid .full{grid-column:1/-1}
 .modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
-.toast{position:fixed;z-index:40;bottom:20px;left:50%;transform:translate(-50%,10px);opacity:0;pointer-events:none;background:#222;color:#fff;padding:10px 15px;border-radius:25px;font-size:12px;transition:.2s}
+.toast{position:fixed;z-index:40;bottom:20px;left:50%;transform:translate(-50%,10px);opacity:0;pointer-events:none;background:#33272b;color:#fff;padding:10px 15px;border-radius:25px;font-size:12px;transition:.2s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:950px){.sidebar{width:190px}main{margin-left:190px;padding-inline:20px}.s4,.s5,.s6{grid-column:span 6}.s7,.s8{grid-column:span 12}}
 @media(max-width:650px){body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}.sidebar{display:none}main{margin:0;padding:14px 12px 26px}
 .mobile-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.mobile-head strong{font:700 21px var(--serif);letter-spacing:.06em}
-.mobile-menu{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 11px}.date-chip{display:none}
+.mobile-menu{border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 11px}.date-chip{display:none}
 .banner{padding:19px;min-height:125px}.banner-art{right:-80px;opacity:.2}.grid{gap:9px}.card{padding:14px}
 .s4,.s5,.s6,.s7,.s8{grid-column:span 12}
 .bottom{display:grid;position:fixed;inset:auto 0 0;z-index:15;grid-template-columns:repeat(5,1fr);padding:7px 3px calc(7px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
-.bottom button{border:0;background:transparent;color:#777;font-size:9px;padding:3px}.bottom button span{display:block;font-size:16px;margin-bottom:2px}.bottom button.active{color:#111}
+.bottom button{border:0;background:transparent;color:#8e7e84;font-size:9px;padding:3px}.bottom button span{display:block;font-size:16px;margin-bottom:2px}.bottom button.active{color:var(--accent-dark)}
 .section-title{font-size:32px}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}}
 </style>
 </head>
 <body>
 <aside class="sidebar">
-  <div class="brand"><strong>MURCIE</strong><small>YEARBOOK · 2027</small></div>
-  <nav class="nav" id="sideNav"></nav>
-  <div class="side-foot">♡ Личное пространство<br>Сохранение на этом устройстве</div>
+ <div class="brand"><strong>MURCIE</strong><small>YEARBOOK · 2027</small></div>
+ <nav class="nav" id="sideNav"></nav>
+ <div class="side-foot">♡ Личное пространство<br>Сохранение на этом устройстве</div>
 </aside>
 <main>
-  <div class="mobile-head"><strong>MURCIE <small style="font:600 9px Arial;letter-spacing:.1em">YEARBOOK 2027</small></strong><button class="mobile-menu" id="menuBtn">☰</button></div>
-  <section class="view active" id="view-home">
-    <div class="topline"><div><div class="eyebrow" id="todayLabel"></div><h1>Мой год, мои правила.</h1><div class="subtitle">Маленькие шаги складываются в большие перемены.</div></div><div class="date-chip">MURCIE · YEARBOOK 2027</div></div>
-    <div class="banner"><div class="eyebrow">ТВОЁ ПРОСТРАНСТВО НА 2027 ГОД</div><h2>Пусть этот год станет твоей историей.</h2><p>Планируй бережно. Замечай, как много ты уже делаешь.</p><div class="banner-art" aria-hidden="true"></div></div>
-    <div class="grid">
-      <section class="card s7"><div class="card-head"><div><h2 class="card-title">Задачи на сегодня</h2><div class="hint">Маленький шаг — тоже шаг</div></div><span class="pill" id="taskCount">0 задач</span></div><div id="homeTasks" class="task-list"></div><form class="form-row" id="taskForm"><input id="taskInput" maxlength="160" placeholder="Добавить задачу…" required><button class="primary">＋</button></form></section>
-      <section class="card s5"><div class="card-head"><div><h2 class="card-title">Эта неделя</h2><div class="hint">Тихий ритм, большие планы</div></div><span>✳</span></div><div class="week" id="week"></div></section>
-      <section class="card s5"><div class="card-head"><div><h2 class="card-title">Бинго привычек</h2><div class="hint">Каждый маленький шаг важен</div></div><button class="icon-btn" data-add="habit">＋</button></div><div id="homeHabits"></div></section>
-      <section class="card s7"><div class="card-head"><div><h2 class="card-title">Твой прогресс</h2><div class="hint">Не оценка — просто мягкий ориентир</div></div><span>♡</span></div><div class="score-wrap"><div class="ring" id="ring"><div><strong id="score">0</strong><small>из 100</small></div></div><div style="flex:1"><div class="hint">Задачи</div><div class="progress"><span id="taskBar"></span></div><div class="hint" style="margin-top:9px">Привычки</div><div class="progress"><span id="habitBar"></span></div></div></div></section>
-      <section class="card s12"><div class="card-head"><div><h2 class="card-title">Заметка для себя</h2><div class="hint">Сохраняется автоматически на этом устройстве</div></div><span>✎</span></div><textarea id="dailyNote" maxlength="3000" placeholder="Что хочется запомнить сегодня?"></textarea></section>
-    </div>
-  </section>
-  <section class="view" id="view-tasks"><div class="eyebrow">Планируй без спешки</div><h2 class="section-title">Мои задачи</h2><div class="card"><div class="card-head"><h2 class="card-title">Все задачи</h2></div><div id="allTasks"></div><form class="form-row" id="taskForm2"><input id="taskInput2" placeholder="Новая задача…" maxlength="160" required><button class="primary">Добавить</button></form></div></section>
-  <section class="view" id="view-habits"><div class="eyebrow">Твой ритм</div><h2 class="section-title">Бинго привычек</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Мои привычки</h2><div class="hint">Отметки хранятся отдельно за каждый день</div></div><button class="btn" data-add="habit">＋ Добавить</button></div><div id="allHabits"></div></div></section>
-  <section class="view" id="view-business"><div class="eyebrow">Творчество становится делом</div><h2 class="section-title">MURCIE / бизнес</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Заказы</h2><div class="hint">Изделие, размер, номер и доставка — всё в одной карточке</div></div><button class="primary" data-add="order">＋ Новый заказ</button></div><div class="grid" style="margin-bottom:12px"><div class="card s4"><div class="hint">Заказов</div><strong id="orderStat">0</strong></div><div class="card s4"><div class="hint">Выручка 2027</div><strong id="revenueStat">0 ₽</strong></div><div class="card s4"><div class="hint">Прибыль 2027</div><strong id="profitStat">0 ₽</strong></div></div><div class="form-row"><input id="orderSearch" placeholder="Поиск по заказу, изделию, клиенту…"><select id="orderFilter" class="field" style="max-width:180px"><option value="">Все статусы</option><option>Новый</option><option>В работе</option><option>Готов</option><option>Отправлен</option><option>Завершён</option><option>Отменён</option></select></div><div id="orders"></div></div></section>
-  <section class="view" id="view-study"><div class="eyebrow">Учись в своём ритме</div><h2 class="section-title">Учёба / КФУ</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Задания, ТЗ и экзамены</h2><div class="hint">Предмет, дедлайн, подробное техническое задание и статус</div></div><button class="primary" data-add="study">＋ Добавить запись</button></div><div id="studyList"></div></div></section>
-  <section class="view" id="view-finance"><div class="eyebrow">Цифры без путаницы</div><h2 class="section-title">Финансы</h2><div class="grid"><section class="card s12"><div class="card-head"><div><h2 class="card-title">Финансы MURCIE</h2><div class="hint">Личные расходы не включаются в выручку бренда</div></div><button class="primary" data-add="finance">＋ Запись</button></div><div class="grid"><div class="card s4"><div class="hint">Выручка</div><strong id="fRevenue">0 ₽</strong></div><div class="card s4"><div class="hint">Расходы бренда</div><strong id="fExpenses">0 ₽</strong></div><div class="card s4"><div class="hint">Прибыль</div><strong id="fProfit">0 ₽</strong></div></div><div class="hint" style="margin:13px 0 5px">Цель выручки на 2027</div><div class="progress"><span id="goalBar"></span></div><div class="hint" id="goalText"></div></section><section class="card s12"><div class="card-head"><h2 class="card-title">Операции бренда</h2></div><div id="financeList"></div></section></div></section>
-  <section class="view" id="view-calendar"><div class="eyebrow">Время принадлежит тебе</div><h2 class="section-title">Календарь 2027</h2><div class="card"><div class="card-head"><button class="icon-btn" id="prevMonth">‹</button><h2 class="card-title" id="monthTitle"></h2><button class="icon-btn" id="nextMonth">›</button></div><div class="week" style="margin-bottom:8px"><div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div></div><div id="calendarGrid" class="week"></div><form id="eventForm" class="form-row"><input type="date" id="eventDate" required><input id="eventText" placeholder="Событие или заметка" required><button class="primary">Добавить</button></form><div id="eventList"></div></div></section>
-  <section class="view" id="view-goals"><div class="eyebrow">То, к чему хочется прийти</div><h2 class="section-title">Мои 12 желаний</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Цели года</h2><div class="hint">Добавь цель, срок и следующий шаг</div></div><button class="primary" data-add="goal">＋ Цель</button></div><div id="goalList"></div></div></section>
-  <section class="view" id="view-notes"><div class="eyebrow">Мысли и идеи</div><h2 class="section-title">Заметки</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Мой архив</h2><div class="hint">Создавай, редактируй и удаляй заметки</div></div><button class="primary" data-add="note">＋ Заметка</button></div><div id="notesList"></div></div></section>
-  <section class="view" id="view-settings"><div class="eyebrow">Личное пространство</div><h2 class="section-title">Настройки и копия данных</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Резервная копия</h2><div class="hint">Скачай JSON и перенеси его на другое устройство вручную</div></div></div><button class="primary" id="exportBtn">Скачать копию JSON</button> <button class="btn" id="importBtn">Импортировать копию</button><input id="importFile" type="file" accept=".json,application/json" hidden><p class="hint" style="margin-top:14px">Данные хранятся в браузере этого устройства. GitHub Pages не синхронизирует их между устройствами.</p></div></section>
+ <div class="mobile-head"><strong>MURCIE <small style="font:600 9px Arial;letter-spacing:.1em">YEARBOOK 2027</small></strong><button class="mobile-menu" id="menuBtn" aria-label="Открыть меню">☰</button></div>
+ <section class="view active" id="view-home">
+  <div class="topline"><div><div class="eyebrow" id="todayLabel"></div><h1>Твой год. Твои планы.</h1><div class="subtitle">Записывай важное, замечай маленькие победы.</div></div><div class="date-chip">MURCIE · YEARBOOK 2027</div></div>
+  <div class="banner"><div class="eyebrow">ТВОЁ ПРОСТРАНСТВО НА 2027 ГОД</div><h2>Пусть каждый день будет немного ближе к мечте.</h2><p>Учёба, любимое дело, забота о себе и планы — в одном месте.</p><div class="banner-art" aria-hidden="true"></div></div>
+  <div class="grid">
+   <section class="card s7"><div class="card-head"><div><h2 class="card-title">Задачи на сегодня</h2><div class="hint">Один шаг за раз</div></div><span class="pill" id="taskCount">0 задач</span></div><div id="homeTasks" class="task-list"></div><form class="form-row" id="taskForm"><input id="taskInput" maxlength="160" placeholder="Добавить задачу…" required><button class="primary" aria-label="Добавить задачу">＋</button></form></section>
+   <section class="card s5"><div class="card-head"><div><h2 class="card-title">Эта неделя</h2><div class="hint">Нажми на день, чтобы открыть дату в календаре</div></div><span>✳</span></div><div class="week" id="week"></div></section>
+   <section class="card s5"><div class="card-head"><div><h2 class="card-title">Привычки</h2><div class="hint">Маленькие обещания себе</div></div><button class="icon-btn" data-add="habit" aria-label="Добавить привычку">＋</button></div><div id="homeHabits"></div></section>
+   <section class="card s7"><div class="card-head"><div><h2 class="card-title">Твой прогресс</h2><div class="hint">Бережный ориентир на сегодня</div></div><span>♡</span></div><div class="score-wrap"><div class="ring" id="ring"><div><strong id="score">0</strong><small>из 100</small></div></div><div style="flex:1"><div class="hint">Задачи</div><div class="progress"><span id="taskBar"></span></div><div class="hint" style="margin-top:9px">Привычки</div><div class="progress"><span id="habitBar"></span></div></div></div></section>
+   <section class="card s6"><div class="card-head"><div><h2 class="card-title">Трекер воды</h2><div class="hint" id="waterLabel">Стаканы сегодня</div></div><span>♡</span></div><div class="water-cups" id="waterCups"></div><div class="form-row"><label class="hint" for="waterGoal">Цель, стаканов</label><input class="field" id="waterGoal" type="number" min="1" max="30" style="max-width:85px"><button class="btn" id="waterReset">Сбросить за сегодня</button></div></section>
+   <section class="card s6"><div class="card-head"><div><h2 class="card-title">Моя копилка</h2><div class="hint">Личные накопления — отдельно от MURCIE</div></div><span>♡</span></div><div id="savingsSummary"></div><div class="form-row"><input id="savingAmount" type="number" min="1" placeholder="Сумма, ₽"><input id="savingNote" placeholder="На что коплю"><button class="primary" id="savingAdd">＋</button></div></section>
+   <section class="card s12"><div class="card-head"><div><h2 class="card-title">Заметка для себя</h2><div class="hint">Сохраняется автоматически на этом устройстве</div></div><span>✎</span></div><textarea id="dailyNote" maxlength="3000" placeholder="Что хочется запомнить сегодня?"></textarea></section>
+  </div>
+ </section>
+ <section class="view" id="view-tasks"><div class="eyebrow">Планируй без спешки</div><h2 class="section-title">Мои задачи</h2><div class="card"><div class="card-head"><h2 class="card-title">Все задачи</h2></div><div id="allTasks"></div><form class="form-row" id="taskForm2"><input id="taskInput2" placeholder="Новая задача…" maxlength="160" required><input id="taskDate2" type="date" aria-label="Дата задачи"><button class="primary">Добавить</button></form></div></section>
+ <section class="view" id="view-habits"><div class="eyebrow">Твой ритм</div><h2 class="section-title">Бинго привычек</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Мои привычки</h2><div class="hint">История отметок хранится по дням</div></div><button class="btn" data-add="habit">＋ Добавить</button></div><div id="allHabits"></div></div></section>
+ <section class="view" id="view-calendar"><div class="eyebrow">Планы и важные даты</div><h2 class="section-title">Календарь 2027</h2><div class="card"><div class="card-head"><button class="icon-btn" id="prevMonth" aria-label="Предыдущий месяц">‹</button><h2 class="card-title" id="monthTitle"></h2><button class="icon-btn" id="nextMonth" aria-label="Следующий месяц">›</button></div><div class="week calendar-weekdays"><div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div></div><div id="calendarGrid" class="week"></div><div id="selectedDateLabel" class="hint" style="margin-top:14px"></div><div id="selectedDateEvents"></div><form id="eventForm" class="form-row"><input type="date" id="eventDate" required><input id="eventText" placeholder="Событие или заметка" required><button class="primary">Добавить</button></form></div></section>
+ <section class="view" id="view-study"><div class="eyebrow">Предметы, задания и дедлайны</div><h2 class="section-title">Учёба / КФУ</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Мои предметы</h2><div class="hint">Добавь предмет — потом записывай по нему задания и важную информацию</div></div><button class="primary" data-add="subject">＋ Предмет</button></div><div id="subjectTabs" class="subject-tabs"></div><div id="subjectDetails"></div></div></section>
+ <section class="view" id="view-business"><div class="eyebrow">Твоё творческое дело</div><h2 class="section-title">MURCIE / бизнес</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Заказы и изделия</h2><div class="hint">Браслет, размер, номер, срок и доставка</div></div><button class="primary" data-add="order">＋ Новый заказ</button></div><div class="grid" style="margin-bottom:10px"><div class="card s4"><div class="hint">Заказов</div><strong id="orderStat">0</strong></div><div class="card s4"><div class="hint">Выручка</div><strong id="revenueStat">0 ₽</strong></div><div class="card s4"><div class="hint">Прибыль</div><strong id="profitStat">0 ₽</strong></div></div><div class="form-row"><input id="orderSearch" placeholder="Поиск по номеру, изделию, клиенту"><select id="orderFilter" class="field" style="max-width:180px"><option value="">Все статусы</option><option>Новый</option><option>В работе</option><option>Готов</option><option>Отправлен</option><option>Завершён</option><option>Отменён</option></select></div><div id="orders"></div></div></section>
+ <section class="view" id="view-finance"><div class="eyebrow">Личные деньги и накопления</div><h2 class="section-title">Мои финансы</h2><div class="grid"><section class="card s12"><div class="card-head"><div><h2 class="card-title">Личный бюджет</h2><div class="hint">Учёт личных доходов и расходов, отдельно от бренда</div></div><button class="primary" data-add="personalFinance">＋ Запись</button></div><div class="grid"><div class="card s4"><div class="hint">Доходы</div><strong id="personalIncome">0 ₽</strong></div><div class="card s4"><div class="hint">Расходы</div><strong id="personalExpenses">0 ₽</strong></div><div class="card s4"><div class="hint">Баланс</div><strong id="personalBalance">0 ₽</strong></div></div><div id="personalFinanceList"></div></section>
+  <section class="card s12"><div class="card-head"><div><h2 class="card-title">Копилка</h2><div class="hint">Цель и пополнения — только личные накопления</div></div><button class="btn" data-add="savingsGoal">＋ Цель накоплений</button></div><div id="savingsPage"></div></section></div></section>
+ <section class="view" id="view-goals"><div class="eyebrow">То, к чему хочется прийти</div><h2 class="section-title">Мои 12 желаний</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Цели года</h2><div class="hint">Запиши мечту, срок и следующий шаг</div></div><button class="primary" data-add="goal">＋ Цель</button></div><div id="goalList"></div></div></section>
+ <section class="view" id="view-notes"><div class="eyebrow">Мысли и идеи</div><h2 class="section-title">Заметки</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Мой архив</h2><div class="hint">Создавай, редактируй и закрепляй заметки</div></div><button class="primary" data-add="note">＋ Заметка</button></div><div id="notesList"></div></div></section>
+ <section class="view" id="view-settings"><div class="eyebrow">Личное пространство</div><h2 class="section-title">Настройки и резервная копия</h2><div class="card"><div class="card-head"><div><h2 class="card-title">Данные планера</h2><div class="hint">Экспортируй копию, чтобы перенести записи вручную</div></div></div><button class="primary" id="exportBtn">Скачать копию JSON</button> <button class="btn" id="importBtn">Импортировать копию</button><input id="importFile" type="file" accept=".json,application/json" hidden><p class="hint" style="margin-top:14px">Записи хранятся в браузере этого устройства. Для синхронизации между устройствами потребуется облачная база.</p></div></section>
 </main>
 <nav class="bottom" id="bottomNav"></nav>
 <div class="modal-backdrop" id="modalBackdrop"><div class="modal"><h2 id="modalTitle"></h2><form id="modalForm"><div id="modalFields" class="form-grid"></div><div class="modal-actions"><button type="button" class="btn" id="cancelModal">Отмена</button><button class="primary">Сохранить</button></div></form></div></div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div><script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>**Часть 2 из 2 — последняя.** Вставь её сразу после части 1, не удаляя уже вставленный код. После этого нажми **Commit changes**. **Поправка:** из-за разрыва между частями в первой части в конце случайно осталась строка с тремя обратными кавычками. Если она есть в редакторе, удали её перед вставкой. Последний символ файла после этой части должен быть `>` в `</html>`.
+
+```html
+<script>
 (()=>{"use strict";
-const KEY="murcie-yearbook-2027-v1";
-const today=new Date();
-const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
-const todayKey=iso(today);
-const uid=()=>globalThis.crypto?.randomUUID?.()||`${Date.now()}-${Math.random().toString(16).slice(2)}`;
+const KEY="murcie-yearbook-2027-v3";
+const today=new Date(),todayKey=toISO(today);
+function toISO(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+const uid=()=>crypto.randomUUID?.()||`${Date.now()}-${Math.random().toString(16).slice(2)}`;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const money=n=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:0}).format(Number(n)||0)+" ₽";
-function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||"{}");return x&&typeof x==="object"?x:{}}catch{return{}}}
-const state=load();
-for(const k of ["tasks","habits","orders","study","finance","events","goals","notes"])if(!Array.isArray(state[k]))state[k]=[];
-if(!state.logs||typeof state.logs!=="object")state.logs={};
+const rub=n=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:0}).format(Number(n)||0)+" ₽";
+function readState(){try{const x=JSON.parse(localStorage.getItem(KEY)||"{}");return x&&typeof x==="object"&&!Array.isArray(x)?x:{}}catch{return{}}}
+const state=readState();
+for(const key of ["tasks","habits","orders","subjects","studyItems","events","goals","notes","personalFinance","savings"])if(!Array.isArray(state[key]))state[key]=[];
+if(!state.habitLogs||typeof state.habitLogs!=="object")state.habitLogs={};
 if(!Number.isInteger(state.month))state.month=today.getMonth();
-if(!Number.isFinite(state.revenueGoal))state.revenueGoal=265000;
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch{notify("Не удалось сохранить данные в браузере.");return false}}
+if(!Number.isFinite(state.waterGoal))state.waterGoal=8;
+if(!state.waterLogs||typeof state.waterLogs!=="object")state.waterLogs={};
+if(!Number.isFinite(state.savingBalance))state.savingBalance=0;
+if(!Number.isFinite(state.savingTarget))state.savingTarget=0;
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch{notify("Не удалось сохранить данные. Скачай резервную копию и проверь свободное место.");return false}}
 let toastTimer;
-function notify(text){const el=document.getElementById("toast");el.textContent=text;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2300)}
+function notify(text){const el=document.getElementById("toast");el.textContent=text;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2500)}
 const groups=[
  ["ПЛАНИРОВАНИЕ",[["home","⌂","Главная"],["tasks","☷","Задачи"],["calendar","▦","Календарь"],["goals","◇","Мои 12 желаний"]]],
- ["МОИ РАЗДЕЛЫ",[["habits","○","Бинго привычек"],["study","▤","Учёба / КФУ"],["business","□","MURCIE / бизнес"],["finance","₽","Финансы"],["notes","✎","Заметки"]]],
+ ["МОИ РАЗДЕЛЫ",[["habits","♡","Бинго привычек"],["study","▤","Учёба / КФУ"],["business","♧","MURCIE / бизнес"],["finance","₽","Мои финансы"],["notes","✎","Заметки"]]],
  ["ПРИЛОЖЕНИЕ",[["settings","⚙","Настройки"]]]
 ];
-const sideNav=document.getElementById("sideNav");
-sideNav.innerHTML=groups.map(([label,items])=>`<div class="nav-label">${label}</div>${items.map(([id,icon,name])=>`<button type="button" data-view="${id}"><span class="nav-icon">${icon}</span>${name}</button>`).join("")}`).join("");
-const quick=[["home","⌂","Главная"],["calendar","▦","Календарь"],["tasks","☷","Задачи"],["business","□","MURCIE"],["settings","•••","Ещё"]];
-document.getElementById("bottomNav").innerHTML=quick.map(([id,icon,name])=>`<button type="button" data-view="${id}"><span>${icon}</span>${name}</button>`).join("");
-function setView(id){document.querySelectorAll(".view").forEach(el=>el.classList.toggle("active",el.id==="view-"+id));document.querySelectorAll("[data-view]").forEach(el=>el.classList.toggle("active",el.dataset.view===id));sideNav.style.display="";window.scrollTo({top:0,behavior:"smooth"})}
-document.addEventListener("click",e=>{const nav=e.target.closest("[data-view]");if(nav){setView(nav.dataset.view);return}const add=e.target.closest("[data-add]");if(add)openModal(add.dataset.add)});
-document.getElementById("menuBtn").addEventListener("click",()=>{const open=sideNav.style.display==="block";if(open){sideNav.removeAttribute("style");return}Object.assign(sideNav.style,{display:"block",position:"fixed",top:"58px",left:"10px",right:"10px",width:"auto",maxHeight:"75vh",padding:"12px",background:"#fff",border:"1px solid var(--line)",borderRadius:"12px",boxShadow:"0 12px 30px #0002"})});
+const side=document.getElementById("sideNav");
+side.innerHTML=groups.map(([title,items])=>`<div class="nav-label">${title}</div>${items.map(([id,icon,label])=>`<button type="button" data-view="${id}"><span class="nav-icon">${icon}</span>${label}</button>`).join("")}`).join("");
+const quick=[["home","⌂","Главная"],["calendar","▦","Календарь"],["tasks","☷","Задачи"],["business","♧","MURCIE"],["settings","•••","Ещё"]];
+document.getElementById("bottomNav").innerHTML=quick.map(([id,icon,label])=>`<button type="button" data-view="${id}"><span>${icon}</span>${label}</button>`).join("");
+function setView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+id));document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===id));side.style.display="";window.scrollTo({top:0,behavior:"smooth"})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(b){setView(b.dataset.view);return}const a=e.target.closest("[data-add]");if(a)openModal(a.dataset.add)});
+document.getElementById("menuBtn").addEventListener("click",()=>{if(side.style.display==="block"){side.removeAttribute("style");return}Object.assign(side.style,{display:"block",position:"fixed",top:"58px",left:"10px",right:"10px",width:"auto",maxHeight:"75vh",padding:"12px",background:"#fff",border:"1px solid var(--line)",borderRadius:"12px",boxShadow:"0 12px 30px #0002"})});
 document.getElementById("todayLabel").textContent=today.toLocaleDateString("ru-RU",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).toUpperCase();
 
-function taskRow(t){return `<div class="task-row"><button class="check ${t.done?"done":""}" data-task="${esc(t.id)}" aria-label="Изменить выполнение">${t.done?"✓":""}</button><span class="task-text ${t.done?"done":""}">${esc(t.text)}</span><button class="del" data-delete-task="${esc(t.id)}" aria-label="Удалить задачу">×</button></div>`}
+function taskHTML(t){return `<div class="task-row"><button class="check ${t.done?"done":""}" data-task="${esc(t.id)}" aria-label="Изменить выполнение">${t.done?"✓":""}</button><span class="task-text ${t.done?"done":""}">${esc(t.text)}</span><button class="del" data-delete-task="${esc(t.id)}" aria-label="Удалить задачу">×</button></div>`}
 function renderTasks(){
  const todayTasks=state.tasks.filter(t=>!t.date||t.date===todayKey);
- document.getElementById("homeTasks").innerHTML=todayTasks.length?todayTasks.map(taskRow).join(""):'<div class="empty">На сегодня задач нет. Добавь первую.</div>';
- document.getElementById("allTasks").innerHTML=state.tasks.length?state.tasks.map(taskRow).join(""):'<div class="empty">Пока задач нет.</div>';
+ document.getElementById("homeTasks").innerHTML=todayTasks.length?todayTasks.map(taskHTML).join(""):'<div class="empty">На сегодня задач нет. Добавь первую.</div>';
+ document.getElementById("allTasks").innerHTML=state.tasks.length?state.tasks.slice().sort((a,b)=>(a.date||"").localeCompare(b.date||"")).map(taskHTML).join(""):'<div class="empty">Пока задач нет.</div>';
  document.getElementById("taskCount").textContent=`${todayTasks.filter(t=>!t.done).length} осталось`;
  const pct=todayTasks.length?Math.round(todayTasks.filter(t=>t.done).length/todayTasks.length*100):0;
  document.getElementById("taskBar").style.width=pct+"%";renderScore()
 }
-function addTask(text){if(!text.trim())return;state.tasks.unshift({id:uid(),text:text.trim(),done:false,date:todayKey});save();renderAll();notify("Задача добавлена")}
-for(const [formId,inputId] of [["taskForm","taskInput"],["taskForm2","taskInput2"]])document.getElementById(formId).addEventListener("submit",e=>{e.preventDefault();const input=document.getElementById(inputId);addTask(input.value);input.value=""});
+function addTask(text,date){if(!text.trim())return;state.tasks.unshift({id:uid(),text:text.trim(),done:false,date:date||todayKey});persist();renderAll();notify("Задача добавлена")}
+document.getElementById("taskForm").addEventListener("submit",e=>{e.preventDefault();const i=document.getElementById("taskInput");addTask(i.value,todayKey);i.value=""});
+document.getElementById("taskForm2").addEventListener("submit",e=>{e.preventDefault();const i=document.getElementById("taskInput2"),d=document.getElementById("taskDate2");addTask(i.value,d.value||todayKey);i.value="";d.value=""});
 document.addEventListener("click",e=>{
- const toggle=e.target.closest("[data-task]");if(toggle){const task=state.tasks.find(t=>t.id===toggle.dataset.task);if(task)task.done=!task.done;save();renderAll()}
- const remove=e.target.closest("[data-delete-task]");if(remove){state.tasks=state.tasks.filter(t=>t.id!==remove.dataset.deleteTask);save();renderAll();notify("Задача удалена")}
+ const b=e.target.closest("[data-task]");if(b){const t=state.tasks.find(x=>x.id===b.dataset.task);if(t)t.done=!t.done;persist();renderAll()}
+ const d=e.target.closest("[data-delete-task]");if(d){state.tasks=state.tasks.filter(x=>x.id!==d.dataset.deleteTask);persist();renderAll();notify("Задача удалена")}
 });
-function renderWeek(){const names=["Пн","Вт","Ср","Чт","Пт","Сб","Вс"],start=new Date(today);start.setDate(today.getDate()-((today.getDay()+6)%7));document.getElementById("week").innerHTML=names.map((name,i)=>{const d=new Date(start);d.setDate(start.getDate()+i);return `<div class="day ${iso(d)===todayKey?"today":""}"><small>${name}</small><b>${d.getDate()}</b></div>`}).join("")}
+function renderWeek(){const names=["Пн","Вт","Ср","Чт","Пт","Сб","Вс"],start=new Date(today);start.setDate(today.getDate()-((today.getDay()+6)%7));document.getElementById("week").innerHTML=names.map((n,i)=>{const d=new Date(start);d.setDate(start.getDate()+i);return `<div class="day ${toISO(d)===todayKey?"today":""}" data-week-date="${toISO(d)}" role="button" tabindex="0"><small>${n}</small><b>${d.getDate()}</b></div>`}).join("")}
+document.getElementById("week").addEventListener("click",e=>{const d=e.target.closest("[data-week-date]");if(d)openCalendarDate(d.dataset.weekDate)});
+document.getElementById("week").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-week-date]")){e.preventDefault();openCalendarDate(e.target.dataset.weekDate)}});
 function renderHabits(){
- const daily=state.logs[todayKey]||{};
- const html=state.habits.length?state.habits.map(h=>`<div class="habit-row"><div><strong>${esc(h.name)}</strong><div class="hint">Прогресс сохраняется по дням</div></div><div style="display:flex;gap:7px;align-items:center"><button class="check ${daily[h.id]?"done":""}" data-habit="${esc(h.id)}" aria-label="Отметить привычку">${daily[h.id]?"✓":""}</button><button class="del" data-delete-habit="${esc(h.id)}" aria-label="Удалить привычку">×</button></div></div>`).join(""):'<div class="empty">Добавь привычку — отметки будут храниться по дням.</div>';
+ const logs=state.habitLogs[todayKey]||{};
+ const html=state.habits.length?state.habits.map(h=>`<div class="habit-row"><div><strong>${esc(h.name)}</strong><div class="hint">Отметки сохраняются по дням</div></div><div style="display:flex;gap:7px;align-items:center"><button class="check ${logs[h.id]?"done":""}" data-habit="${esc(h.id)}" aria-label="Отметить привычку">${logs[h.id]?"✓":""}</button><button class="del" data-delete-habit="${esc(h.id)}" aria-label="Удалить привычку">×</button></div></div>`).join(""):'<div class="empty">Добавь привычку — отметки будут храниться по дням.</div>';
  document.getElementById("homeHabits").innerHTML=html;document.getElementById("allHabits").innerHTML=html;
- const pct=state.habits.length?Math.round(state.habits.filter(h=>daily[h.id]).length/state.habits.length*100):0;
+ const pct=state.habits.length?Math.round(state.habits.filter(h=>logs[h.id]).length/state.habits.length*100):0;
  document.getElementById("habitBar").style.width=pct+"%";renderScore()
 }
 document.addEventListener("click",e=>{
- const toggle=e.target.closest("[data-habit]");if(toggle){state.logs[todayKey]??={};const id=toggle.dataset.habit;state.logs[todayKey][id]=!state.logs[todayKey][id];save();renderAll()}
- const remove=e.target.closest("[data-delete-habit]");if(remove&&confirm("Удалить эту привычку?")){state.habits=state.habits.filter(h=>h.id!==remove.dataset.deleteHabit);save();renderAll();notify("Привычка удалена")}
+ const b=e.target.closest("[data-habit]");if(b){state.habitLogs[todayKey]??={};const id=b.dataset.habit;state.habitLogs[todayKey][id]=!state.habitLogs[todayKey][id];persist();renderAll()}
+ const d=e.target.closest("[data-delete-habit]");if(d&&confirm("Удалить привычку?")){state.habits=state.habits.filter(x=>x.id!==d.dataset.deleteHabit);persist();renderAll()}
 });
 function renderScore(){const a=parseInt(document.getElementById("taskBar").style.width)||0,b=parseInt(document.getElementById("habitBar").style.width)||0,n=Math.round((a+b)/2);document.getElementById("score").textContent=n;document.getElementById("ring").style.setProperty("--pct",n+"%")}
 
-function renderOrders(){
- const query=(document.getElementById("orderSearch").value||"").trim().toLowerCase(),filter=document.getElementById("orderFilter").value;
- const orders=state.orders.filter(o=>(!filter||o.status===filter)&&(!query||JSON.stringify(o).toLowerCase().includes(query)));
- document.getElementById("orders").innerHTML=orders.length?orders.map(o=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(o.number||"Заказ")} · ${esc(o.product||"Изделие")}</div><div class="record-meta">Размер: ${esc(o.size||"—")} · Количество: ${esc(o.quantity||1)} · Клиент: ${esc(o.customer||"—")}</div><div class="record-meta">Доставка: ${esc(o.delivery||"—")} · Срок: ${esc(o.deadline||"—")} · Статус: ${esc(o.status||"Новый")}</div><div class="record-meta">Цена: ${money(o.price)} · Расходы: ${money(o.cost)}${o.notes?" · "+esc(o.notes):""}</div></div><div class="record-actions"><button class="btn" data-edit="order" data-id="${esc(o.id)}">Изменить</button><button class="btn" data-remove="orders" data-id="${esc(o.id)}">×</button></div></div></article>`).join(""):'<div class="empty">Заказов пока нет. Добавь первый.</div>';
- const active=state.orders.filter(o=>o.status!=="Отменён"),revenue=active.reduce((sum,o)=>sum+Number(o.price||0)*Number(o.quantity||1),0),profit=active.reduce((sum,o)=>sum+(Number(o.price||0)-Number(o.cost||0))*Number(o.quantity||1),0);
- document.getElementById("orderStat").textContent=state.orders.length;
- document.getElementById("revenueStat").textContent=money(revenue);
- document.getElementById("profitStat").textContent=money(profit)
+function renderWater(){
+ const count=Number(state.waterLogs[todayKey])||0,goal=Math.max(1,Math.min(30,Number(state.waterGoal)||8));
+ document.getElementById("waterGoal").value=goal;
+ document.getElementById("waterLabel").textContent=`Выпито ${count} из ${goal} стаканов`;
+ document.getElementById("waterCups").innerHTML=Array.from({length:goal},(_,i)=>`<button type="button" class="water-cup" data-water="${i}" style="--fill:${i<count?"100%":"0%"}" aria-label="Стакан ${i+1}${i<count?", выпит":""}"></button>`).join("");
 }
-document.getElementById("orderSearch").addEventListener("input",renderOrders);
-document.getElementById("orderFilter").addEventListener("change",renderOrders);function renderStudy(){
- const list=state.study.slice().sort((a,b)=>(a.date||"").localeCompare(b.date||""));
- document.getElementById("studyList").innerHTML=list.length?list.map(x=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(x.title)} · ${esc(x.subject||"Предмет не указан")}</div><div class="record-meta">Тип: ${esc(x.type||"Задание")} · Дедлайн: ${esc(x.date||"—")} · Статус: ${esc(x.status||"Не начато")}</div><div class="record-meta">${esc(x.details||"")}</div>${x.notes?`<div class="record-meta">Заметки: ${esc(x.notes)}</div>`:""}</div><div class="record-actions"><button class="btn" data-edit="study" data-id="${esc(x.id)}">Изменить</button><button class="btn" data-remove="study" data-id="${esc(x.id)}" aria-label="Удалить запись">×</button></div></div></article>`).join(""):'<div class="empty">Пока записей нет. Добавь задание, ТЗ или экзамен.</div>'
-}
-function renderFinance(){
- const year=state.finance.filter(x=>(x.date||"").startsWith("2027"));
- const income=year.filter(x=>x.kind==="Доход").reduce((a,x)=>a+Number(x.amount||0),0);
- const expenses=year.filter(x=>x.kind==="Расход").reduce((a,x)=>a+Number(x.amount||0),0);
- document.getElementById("fRevenue").textContent=money(income);
- document.getElementById("fExpenses").textContent=money(expenses);
- document.getElementById("fProfit").textContent=money(income-expenses);
- const pct=state.revenueGoal?Math.min(100,Math.round(income/state.revenueGoal*100)):0;
- document.getElementById("goalBar").style.width=pct+"%";
- document.getElementById("goalText").textContent=`${money(income)} из ${money(state.revenueGoal)} · осталось ${money(Math.max(0,state.revenueGoal-income))} · ${pct}%`;
- const list=state.finance.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""));
- document.getElementById("financeList").innerHTML=list.length?list.map(x=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(x.kind)} · ${money(x.amount)}</div><div class="record-meta">${esc(x.date||"—")} · ${esc(x.category||"Без категории")} · ${esc(x.description||"")}</div></div><div class="record-actions"><button class="btn" data-edit="finance" data-id="${esc(x.id)}">Изменить</button><button class="btn" data-remove="finance" data-id="${esc(x.id)}">×</button></div></div></article>`).join(""):'<div class="empty">Записей пока нет.</div>'
-}
-function renderGoals(){
- const list=document.getElementById("goalList");
- list.innerHTML=state.goals.length?state.goals.map(g=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(g.title)}</div><div class="record-meta">${esc(g.category||"Цель")} · Срок: ${esc(g.deadline||"—")} · Прогресс: ${Number(g.progress)||0}%</div>${g.description?`<div class="record-meta">${esc(g.description)}</div>`:""}</div><div class="record-actions"><button class="btn" data-edit="goal" data-id="${esc(g.id)}">Изменить</button><button class="btn" data-remove="goals" data-id="${esc(g.id)}">×</button></div></div><div class="progress" style="margin-top:10px"><span style="width:${Math.max(0,Math.min(100,Number(g.progress)||0))}%"></span></div></article>`).join(""):'<div class="empty">Добавь первую цель на 2027 год.</div>'
-}
-function renderNotes(){
- const list=state.notes.slice().sort((a,b)=>Number(Boolean(b.pinned))-Number(Boolean(a.pinned))||(b.updated||"").localeCompare(a.updated||""));
- document.getElementById("notesList").innerHTML=list.length?list.map(n=>`<article class="record"><div class="record-top"><div><div class="record-title">${n.pinned?"◆ ":""}${esc(n.title)}</div><div class="record-meta">${esc(n.category||"Заметка")} · Обновлено: ${esc(n.updated||"—")}</div><div class="record-meta" style="white-space:pre-wrap">${esc(n.body||"")}</div></div><div class="record-actions"><button class="btn" data-edit="note" data-id="${esc(n.id)}">Изменить</button><button class="btn" data-remove="notes" data-id="${esc(n.id)}">×</button></div></div></article>`).join(""):'<div class="empty">Пока заметок нет.</div>'
-}
-function renderCalendar(){
- const year=2027,month=state.month,first=new Date(year,month,1),count=new Date(year,month+1,0).getDate(),offset=(first.getDay()+6)%7;
- document.getElementById("monthTitle").textContent=first.toLocaleDateString("ru-RU",{month:"long",year:"numeric"});
- const cells=Array(offset).fill('<div></div>');
- for(let day=1;day<=count;day++){
-  const key=`${year}-${String(month+1).padStart(2,"0")}-${String(day).padStart(2,"0")}`;
-  const marked=state.events.some(e=>e.date===key)||state.study.some(e=>e.date===key);
-  cells.push(`<div class="day ${key===todayKey?"today":""}" title="${marked?"Есть запись":""}"><small>${marked?"•":" "}</small><b>${day}</b></div>`)
- }
- document.getElementById("calendarGrid").innerHTML=cells.join("");
- const events=state.events.slice().sort((a,b)=>a.date.localeCompare(b.date));
- document.getElementById("eventList").innerHTML=events.length?events.map(x=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(x.title)}</div><div class="record-meta">${esc(x.date)}</div></div><button class="btn" data-remove="events" data-id="${esc(x.id)}">Удалить</button></div></article>`).join(""):'<div class="empty">Событий пока нет.</div>'
-}
-document.getElementById("prevMonth").addEventListener("click",()=>{state.month=(state.month+11)%12;save();renderCalendar()});
-document.getElementById("nextMonth").addEventListener("click",()=>{state.month=(state.month+1)%12;save();renderCalendar()});
-document.getElementById("eventForm").addEventListener("submit",e=>{e.preventDefault();const date=document.getElementById("eventDate").value,title=document.getElementById("eventText").value.trim();if(!date||!title)return;state.events.push({id:uid(),date,title});save();e.target.reset();renderCalendar();notify("Событие добавлено")});
+document.getElementById("waterGoal").addEventListener("change",e=>{state.waterGoal=Math.max(1,Math.min(30,Number(e.target.value)||8));persist();renderWater()});
+document.getElementById("waterCups").addEventListener("click",e=>{const b=e.target.closest("[data-water]");if(!b)return;const i=Number(b.dataset.water),n=Number(state.waterLogs[todayKey])||0;state.waterLogs[todayKey]=i<n?i:i+1;persist();renderWater()});
+document.getElementById("waterReset").addEventListener("click",()=>{state.waterLogs[todayKey]=0;persist();renderWater();notify("Трек воды сброшен за сегодня")});
 
-const field=(name,label,type="text",options={})=>({name,label,type,...options});
+function renderSavings(){
+ const balance=Number(state.savingBalance)||0,target=Number(state.savingTarget)||0,pct=target?Math.min(100,Math.round(balance/target*100)):0;
+ const html=`<strong>${rub(balance)}</strong>${target?` <span class="hint">из ${rub(target)} · ${pct}%</span><div class="progress" style="margin-top:8px"><span style="width:${pct}%"></span></div>`:""}<div class="hint" style="margin-top:5px">${esc(state.savingName||"Личные накопления")}</div>`;
+ document.getElementById("savingsSummary").innerHTML=html;
+ document.getElementById("savingsPage").innerHTML=`<div class="record"><div class="record-title">${esc(state.savingName||"Моя цель накоплений")}</div><div class="record-meta">Накоплено: ${rub(balance)}${target?" · Цель: "+rub(target):""}</div>${target?`<div class="progress" style="margin-top:9px"><span style="width:${pct}%"></span></div>`:""}<div class="form-row"><input id="savingPageAmount" type="number" min="1" placeholder="Пополнить, ₽"><button class="primary" id="savingPageAdd">Пополнить</button><button class="btn" data-add="savingsGoal">Изменить цель</button></div></div>`;
+}
+function addSaving(inputId,noteId){const amount=Number(document.getElementById(inputId)?.value);if(!Number.isFinite(amount)||amount<=0){notify("Укажи сумму больше нуля");return}state.savingBalance=(Number(state.savingBalance)||0)+amount;state.savings.unshift({id:uid(),amount,note:noteId?document.getElementById(noteId).value.trim():"",date:todayKey});persist();renderSavings();document.getElementById(inputId).value="";if(noteId)document.getElementById(noteId).value="";notify("Копилка пополнена")}
+document.getElementById("savingAdd").addEventListener("click",()=>addSaving("savingAmount","savingNote"));
+document.getElementById("savingsPage").addEventListener("click",e=>{if(e.target.id==="savingPageAdd")addSaving("savingPageAmount")});
+
+function renderOrders(){
+ const query=(document.getElementById("orderSearch").value||"").toLowerCase(),filter=document.getElementById("orderFilter").value;
+ const list=state.orders.filter(o=>(!filter||o.status===filter)&&(!query||JSON.stringify(o).toLowerCase().includes(query)));
+ document.getElementById("orders").innerHTML=list.length?list.map(o=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(o.number||"Заказ")} · ${esc(o.product||"Изделие")}</div><div class="record-meta">Размер: ${esc(o.size||"—")} · Количество: ${esc(o.quantity||1)} · Клиент: ${esc(o.customer||"—")}</div><div class="record-meta">Контакт: ${esc(o.phone||"—")} · Доставка: ${esc(o.delivery||"—")}</div><div class="record-meta">Срок: ${esc(o.deadline||"—")} · Статус: ${esc(o.status||"Новый")}</div><div class="record-meta">Сумма: ${rub(Number(o.price||0)*Number(o.quantity||1))} · Себестоимость: ${rub(Number(o.cost||0)*Number(o.quantity||1))}${o.notes?" · "+esc(o.notes):""}</div></div><div class="record-actions"><button class="btn" data-edit="order" data-id="${esc(o.id)}">Изменить</button><button class="btn" data-remove="orders" data-id="${esc(o.id)}">×</button></div></div></article>`).join(""):'<div class="empty">Заказов пока нет. Добавь первый.</div>';
+ const active=state.orders.filter(o=>o.status!=="Отменён"),revenue=active.reduce((n,o)=>n+Number(o.price||0)*Number(o.quantity||1),0),profit=active.reduce((n,o)=>n+(Number(o.price||0)-Number(o.cost||0))*Number(o.quantity||1),0);
+ document.getElementById("orderStat").textContent=state.orders.length;document.getElementById("revenueStat").textContent=rub(revenue);document.getElementById("profitStat").textContent=rub(profit)
+}
+document.getElementById("orderSearch").addEventListener("input",renderOrders);document.getElementById("orderFilter").addEventListener("change",renderOrders);
+
+function renderSubjects(){
+ const tabs=document.getElementById("subjectTabs");
+ tabs.innerHTML=state.subjects.map(s=>`<button class="subject-tab ${state.activeSubject===s.id?"active":""}" data-subject="${esc(s.id)}">${esc(s.name)}</button>`).join("")+`<button class="subject-tab ${state.activeSubject==="all"?"active":""}" data-subject="all">Все задания</button>`;
+ const current=state.subjects.find(s=>s.id===state.activeSubject);
+ const items=state.studyItems.filter(x=>state.activeSubject==="all"||x.subjectId===state.activeSubject);
+ const intro=current?`<article class="record"><div class="record-top"><div><div class="record-title">${esc(current.name)}</div><div class="record-meta">${esc(current.teacher||"Преподаватель не указан")} · ${esc(current.room||"Кабинет не указан")}</div><div class="record-meta" style="white-space:pre-wrap">${esc(current.info||"Добавь важную информацию по предмету.")}</div></div><div class="record-actions"><button class="btn" data-edit="subject" data-id="${esc(current.id)}">Изменить</button><button class="btn" data-remove="subjects" data-id="${esc(current.id)}">×</button></div></div></article>`:"";
+ const addButton=state.subjects.length?`<button class="btn" data-add="studyItem">＋ Задание / экзамен</button>`:"";
+ const rows=items.length?items.map(x=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(x.title)} · ${esc(state.subjects.find(s=>s.id===x.subjectId)?.name||"Предмет удалён")}</div><div class="record-meta">${esc(x.type||"Задание")} · Дедлайн: ${esc(x.date||"—")} · Статус: ${esc(x.status||"Не начато")}</div><div class="record-meta" style="white-space:pre-wrap">${esc(x.details||"")}</div></div><div class="record-actions"><button class="btn" data-edit="studyItem" data-id="${esc(x.id)}">Изменить</button><button class="btn" data-remove="studyItems" data-id="${esc(x.id)}">×</button></div></div></article>`).join(""):'<div class="empty">Для этого предмета пока нет заданий.</div>';
+ document.getElementById("subjectDetails").innerHTML=(state.subjects.length?intro+addButton+rows:'<div class="empty">Добавь первый предмет, чтобы записывать по нему задания и важную информацию.</div>')
+}
+document.getElementById("subjectTabs").addEventListener("click",e=>{const b=e.target.closest("[data-subject]");if(!b)return;state.activeSubject=b.dataset.subject;renderSubjects()});
+
 const schemas={
- habit:{title:"Новая привычка",fields:[field("name","Название","text",{required:true,maxlength:80})]},
- order:{title:"Заказ MURCIE",fields:[field("number","Номер заказа"),field("product","Какой браслет / изделие","text",{required:true}),field("size","Размер"),field("quantity","Количество","number",{value:1,min:1}),field("customer","Имя клиента"),field("phone","Телефон / контакт"),field("deadline","Срок изготовления","date"),field("delivery","Куда и как отправить","text",{full:true}),field("status","Статус","select",{options:["Новый","В работе","Готов","Отправлен","Завершён","Отменён"]}),field("price","Цена заказа, ₽","number",{min:0}),field("cost","Расходы / себестоимость, ₽","number",{min:0}),field("notes","Заметки","textarea",{full:true})]},
- study:{title:"Учёба / КФУ",fields:[field("title","Название задания / ТЗ / экзамена","text",{required:true,full:true}),field("subject","Предмет"),field("type","Тип","select",{options:["Задание","Техническое задание","Экзамен","Проект","Другое"]}),field("date","Дедлайн","date"),field("status","Статус","select",{options:["Не начато","В процессе","Готово"]}),field("details","Подробное ТЗ / что нужно сделать","textarea",{full:true}),field("notes","Заметки / результат","textarea",{full:true})]},
- finance:{title:"Финансовая запись MURCIE",fields:[field("kind","Операция","select",{options:["Доход","Расход"]}),field("amount","Сумма, ₽","number",{required:true,min:0}),field("date","Дата","date",{value:todayKey}),field("category","Категория"),field("description","Описание","text",{full:true})]},
- goal:{title:"Цель года",fields:[field("title","Название цели","text",{required:true,full:true}),field("category","Категория"),field("deadline","Срок","date"),field("progress","Прогресс, %","number",{min:0,max:100,value:0}),field("description","Описание и следующий шаг","textarea",{full:true})]},
- note:{title:"Заметка",fields:[field("title","Заголовок","text",{required:true}),field("category","Категория"),field("body","Текст заметки","textarea",{full:true}),field("pinned","Закрепить","select",{options:["Нет","Да"]})]}
+ habit:{title:"Новая привычка",list:"habits",fields:[["name","Название","text",true]]},
+ order:{title:"Заказ MURCIE",list:"orders",fields:[["number","Номер заказа"],["product","Изделие / браслет","text",true],["size","Размер"],["quantity","Количество","number",false,1],["customer","Имя клиента"],["phone","Телефон / контакт"],["deadline","Срок изготовления","date"],["delivery","Адрес или способ отправки","text",false,"",true],["status","Статус","select",false,["Новый","В работе","Готов","Отправлен","Завершён","Отменён"]],["price","Цена за штуку, ₽","number"],["cost","Себестоимость за штуку, ₽","number"],["notes","Заметки","textarea",false,"",true]]},
+ subject:{title:"Новый предмет",list:"subjects",fields:[["name","Название предмета","text",true],["teacher","Преподаватель"],["room","Кабинет / ссылка"],["info","Важное по предмету","textarea",false,"",true]]},
+ studyItem:{title:"Задание или экзамен",list:"studyItems",fields:[["subjectId","Предмет","select",true],["title","Название задания / экзамена","text",true],["type","Тип","select",false,["Задание","Техническое задание","Экзамен","Проект","Другое"]],["date","Дедлайн","date"],["status","Статус","select",false,["Не начато","В процессе","Готово"]],["details","Подробности / ТЗ","textarea",false,"",true]]},
+ personalFinance:{title:"Личная финансовая запись",list:"personalFinance",fields:[["kind","Операция","select",true,["Доход","Расход"]],["amount","Сумма, ₽","number",true],["date","Дата","date"],["category","Категория"],["description","Описание","text",false,"",true]]},
+ savingsGoal:{title:"Личная копилка",special:"savingsGoal",fields:[["savingName","На что копишь"],["savingTarget","Целевая сумма, ₽","number"]]},
+ goal:{title:"Цель года",list:"goals",fields:[["title","Название цели","text",true],["category","Категория"],["deadline","Срок","date"],["progress","Прогресс, %","number"],["description","Описание и следующий шаг","textarea",false,"",true]]},
+ note:{title:"Заметка",list:"notes",fields:[["title","Заголовок","text",true],["category","Категория"],["body","Текст","textarea",false,"",true],["pinned","Закрепить","select",false,["Нет","Да"]]]}
 };
-let modalType=null,editingId=null;
+let modalType="",editingId=null;
 function openModal(type,id=null){
- const schema=schemas[type];if(!schema)return;
- modalType=type;editingId=id;
- const collection=type==="habit"?"habits":type==="order"?"orders":type==="study"?"study":type==="finance"?"finance":type==="goal"?"goals":"notes";
- const record=id?state[collection].find(x=>x.id===id):null;
- document.getElementById("modalTitle").textContent=record?"Изменить запись":schema.title;
- const fields=document.getElementById("modalFields");
- fields.innerHTML=schema.fields.map(f=>{
-  const value=record?(f.name==="pinned"?(record.pinned?"Да":"Нет"):record[f.name]??""):f.value??"";
-  const required=f.required?"required":"",max=f.maxlength?`maxlength="${f.maxlength}"`:"",min=f.min!==undefined?`min="${f.min}"`:"",maxn=f.max!==undefined?`max="${f.max}"`:"";
-  const cls=f.full?"full":"";
-  let control;
-  if(f.type==="textarea")control=`<textarea name="${f.name}" ${required} ${max}>${esc(value)}</textarea>`;
-  else if(f.type==="select")control=`<select name="${f.name}">${(f.options||[]).map(o=>`<option ${String(value)===o?"selected":""}>${esc(o)}</option>`).join("")}</select>`;
-  else control=`<input name="${f.name}" type="${f.type||"text"}" value="${esc(value)}" ${required} ${max} ${min} ${maxn}>`;
-  return `<label class="${cls}">${esc(f.label)}${control}</label>`
+ const schema=schemas[type];if(!schema)return;modalType=type;editingId=id;
+ document.getElementById("modalTitle").textContent=id?"Изменить запись":schema.title;
+ const old=id?(schema.special?null:state[schema.list].find(x=>x.id===id)):null;
+ document.getElementById("modalFields").innerHTML=schema.fields.map(([name,label,typeInput="text",required=false,extra="",full=false])=>{
+  let value=old?old[name]??"":(typeInput==="date"&&name==="date"?todayKey:typeof extra==="number"?extra:"");
+  if(name==="subjectId"&&typeInput==="select"){
+   const opts=state.subjects.map(s=>`<option value="${esc(s.id)}" ${String(value)===s.id?"selected":""}>${esc(s.name)}</option>`).join("");
+   return `<label class="${full?"full":""}">${esc(label)}<select name="${name}" required>${opts}</select></label>`
+  }
+  if(typeInput==="select"){
+   const options=(Array.isArray(extra)?extra:["Да","Нет"]);
+   return `<label class="${full?"full":""}">${esc(label)}<select name="${name}" ${required?"required":""}>${options.map(o=>`<option ${String(value)===o?"selected":""}>${esc(o)}</option>`).join("")}</select></label>`
+  }
+  const req=required?"required":"";
+  const control=typeInput==="textarea"?`<textarea name="${name}" ${req}>${esc(value)}</textarea>`:`<input name="${name}" type="${typeInput}" value="${esc(value)}" ${req} ${typeInput==="number"?'min="0"':""}>`;
+  return `<label class="${full?"full":""}">${esc(label)}${control}</label>`
  }).join("");
  document.getElementById("modalBackdrop").classList.add("open");
  document.querySelector("#modalFields input,#modalFields textarea,#modalFields select")?.focus()
@@ -242,52 +251,67 @@ function openModal(type,id=null){
 document.getElementById("cancelModal").addEventListener("click",()=>document.getElementById("modalBackdrop").classList.remove("open"));
 document.getElementById("modalBackdrop").addEventListener("click",e=>{if(e.target.id==="modalBackdrop")e.currentTarget.classList.remove("open")});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("modalBackdrop").classList.remove("open")});
-document.addEventListener("click",e=>{const edit=e.target.closest("[data-edit]");if(edit)openModal(edit.dataset.edit,edit.dataset.id)});document.getElementById("modalForm").addEventListener("submit",e=>{
- e.preventDefault();
- const data=Object.fromEntries(new FormData(e.currentTarget).entries());
- document.querySelectorAll("#modalFields input[type=number]").forEach(input=>{if(input.name in data)data[input.name]=Number(data[input.name])||0});
- const type=modalType;
- const collection=type==="habit"?"habits":type==="order"?"orders":type==="study"?"study":type==="finance"?"finance":type==="goal"?"goals":"notes";
- if(type==="habit"&&!data.name?.trim())return;
- if(type==="order"&&!data.product?.trim())return;
- if(type==="study"&&!data.title?.trim())return;
- if(type==="goal"&&!data.title?.trim())return;
- if(type==="note"&&!data.title?.trim())return;
- if(type==="note")data.pinned=data.pinned==="Да";
- if(editingId){const index=state[collection].findIndex(x=>x.id===editingId);if(index>=0)state[collection][index]={...state[collection][index],...data,updated:todayKey}}
- else state[collection].unshift({id:uid(),...data,created:todayKey,updated:todayKey});
- save();document.getElementById("modalBackdrop").classList.remove("open");e.currentTarget.reset();renderAll();notify(editingId?"Изменения сохранены":"Запись добавлена")
+document.addEventListener("click",e=>{const b=e.target.closest("[data-edit]");if(b)openModal(b.dataset.edit,b.dataset.id)});
+document.getElementById("modalForm").addEventListener("submit",e=>{
+ e.preventDefault();const data=Object.fromEntries(new FormData(e.currentTarget).entries()),schema=schemas[modalType];
+ for(const input of document.querySelectorAll("#modalFields input[type=number]"))if(input.name in data)data[input.name]=Number(data[input.name])||0;
+ if(modalType==="note")data.pinned=data.pinned==="Да";
+ if(schema.special==="savingsGoal"){state.savingName=String(data.savingName||"Моя цель").trim();state.savingTarget=Number(data.savingTarget)||0}
+ else if(editingId){const i=state[schema.list].findIndex(x=>x.id===editingId);if(i>=0)state[schema.list][i]={...state[schema.list][i],...data,updated:todayKey}}
+ else state[schema.list].unshift({id:uid(),...data,created:todayKey,updated:todayKey});
+ if(modalType==="subject"&&!state.activeSubject)state.activeSubject=state.subjects[0]?.id||"all";
+ persist();document.getElementById("modalBackdrop").classList.remove("open");e.currentTarget.reset();renderAll();notify(editingId?"Изменения сохранены":"Запись добавлена")
 });
-document.addEventListener("click",e=>{
- const remove=e.target.closest("[data-remove]");if(!remove)return;
- if(!confirm("Удалить эту запись?"))return;
- const list=remove.dataset.remove,id=remove.dataset.id;
- if(Array.isArray(state[list]))state[list]=state[list].filter(x=>x.id!==id);
- save();renderAll();notify("Запись удалена")
-});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-remove]");if(!b)return;if(!confirm("Удалить запись?"))return;const list=b.dataset.remove,id=b.dataset.id;state[list]=state[list].filter(x=>x.id!==id);if(list==="subjects")state.studyItems=state.studyItems.filter(x=>x.subjectId!==id);persist();renderAll();notify("Запись удалена")});
+
+let selectedDate=todayKey;
+function openCalendarDate(date){if(!date.startsWith("2027-"))return;setView("calendar");const month=Number(date.slice(5,7))-1;if(month>=0&&month<12)state.month=month;selectedDate=date;renderCalendar();document.getElementById("eventDate").value=date}
+function renderCalendar(){
+ const year=2027,month=state.month,first=new Date(year,month,1),days=new Date(year,month+1,0).getDate(),offset=(first.getDay()+6)%7;
+ document.getElementById("monthTitle").textContent=first.toLocaleDateString("ru-RU",{month:"long",year:"numeric"});
+ const cells=Array(offset).fill("<div></div>");
+ for(let d=1;d<=days;d++){
+  const key=`2027-${String(month+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
+  const has=state.events.some(x=>x.date===key)||state.studyItems.some(x=>x.date===key)||state.tasks.some(x=>x.date===key);
+  cells.push(`<button type="button" class="day ${key===todayKey?"today":""}" data-calendar-date="${key}" style="border:1px solid ${key===selectedDate?"#d99aaa":"transparent"};background:${key===selectedDate?"var(--accent-pale)":"transparent"}"><small>${has?"•":" "}</small><b>${d}</b></button>`)
+ }
+ document.getElementById("calendarGrid").innerHTML=cells.join("");
+ const label=document.getElementById("selectedDateLabel");label.textContent=new Date(selectedDate+"T12:00:00").toLocaleDateString("ru-RU",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+ const ev=state.events.filter(x=>x.date===selectedDate),study=state.studyItems.filter(x=>x.date===selectedDate),tasks=state.tasks.filter(x=>x.date===selectedDate);
+ const rows=[...ev.map(x=>`<div class="record"><div class="record-top"><div><div class="record-title">${esc(x.title)}</div><div class="record-meta">Событие</div></div><button class="btn" data-remove="events" data-id="${esc(x.id)}">Удалить</button></div></div>`),...study.map(x=>`<div class="record"><div class="record-title">${esc(x.title)} · ${esc(state.subjects.find(s=>s.id===x.subjectId)?.name||"Учёба")}</div><div class="record-meta">${esc(x.type||"Задание")}</div></div>`),...tasks.map(x=>`<div class="record"><div class="record-title">${esc(x.text)}</div><div class="record-meta">Задача${x.done?" · Выполнена":""}</div></div>`)];
+ document.getElementById("selectedDateEvents").innerHTML=rows.length?rows.join(""):'<div class="empty">На эту дату пока ничего не запланировано.</div>'
+}
+document.getElementById("calendarGrid").addEventListener("click",e=>{const b=e.target.closest("[data-calendar-date]");if(!b)return;selectedDate=b.dataset.calendarDate;document.getElementById("eventDate").value=selectedDate;renderCalendar()});
+document.getElementById("prevMonth").addEventListener("click",()=>{state.month=(state.month+11)%12;selectedDate=`2027-${String(state.month+1).padStart(2,"0")}-01`;persist();renderCalendar()});
+document.getElementById("nextMonth").addEventListener("click",()=>{state.month=(state.month+1)%12;selectedDate=`2027-${String(state.month+1).padStart(2,"0")}-01`;persist();renderCalendar()});
+document.getElementById("eventForm").addEventListener("submit",e=>{e.preventDefault();const date=document.getElementById("eventDate").value,title=document.getElementById("eventText").value.trim();if(!date||!title)return;state.events.unshift({id:uid(),date,title});selectedDate=date;persist();e.target.reset();document.getElementById("eventDate").value=date;renderCalendar();notify("Событие добавлено")});
+
+function renderFinance(){
+ const income=state.personalFinance.filter(x=>x.kind==="Доход").reduce((a,x)=>a+Number(x.amount||0),0),expenses=state.personalFinance.filter(x=>x.kind==="Расход").reduce((a,x)=>a+Number(x.amount||0),0);
+ document.getElementById("personalIncome").textContent=rub(income);document.getElementById("personalExpenses").textContent=rub(expenses);document.getElementById("personalBalance").textContent=rub(income-expenses);
+ const list=state.personalFinance.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+ document.getElementById("personalFinanceList").innerHTML=list.length?list.map(x=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(x.kind)} · ${rub(x.amount)}</div><div class="record-meta">${esc(x.date||"—")} · ${esc(x.category||"Без категории")} · ${esc(x.description||"")}</div></div><div class="record-actions"><button class="btn" data-edit="personalFinance" data-id="${esc(x.id)}">Изменить</button><button class="btn" data-remove="personalFinance" data-id="${esc(x.id)}">×</button></div></div></article>`).join(""):'<div class="empty">Личных финансовых записей пока нет.</div>';
+ renderSavings()
+}
+function renderGoals(){document.getElementById("goalList").innerHTML=state.goals.length?state.goals.map(g=>`<article class="record"><div class="record-top"><div><div class="record-title">${esc(g.title)}</div><div class="record-meta">${esc(g.category||"Цель")} · Срок: ${esc(g.deadline||"—")} · Прогресс: ${Number(g.progress)||0}%</div><div class="record-meta">${esc(g.description||"")}</div></div><div class="record-actions"><button class="btn" data-edit="goal" data-id="${esc(g.id)}">Изменить</button><button class="btn" data-remove="goals" data-id="${esc(g.id)}">×</button></div></div><div class="progress" style="margin-top:8px"><span style="width:${Math.min(100,Number(g.progress)||0)}%"></span></div></article>`).join(""):'<div class="empty">Добавь первую цель на год.</div>'}
+function renderNotes(){const list=state.notes.slice().sort((a,b)=>Number(Boolean(b.pinned))-Number(Boolean(a.pinned)));document.getElementById("notesList").innerHTML=list.length?list.map(n=>`<article class="record"><div class="record-top"><div><div class="record-title">${n.pinned?"◆ ":""}${esc(n.title)}</div><div class="record-meta">${esc(n.category||"Заметка")} · ${esc(n.updated||"")}</div><div class="record-meta" style="white-space:pre-wrap">${esc(n.body||"")}</div></div><div class="record-actions"><button class="btn" data-edit="note" data-id="${esc(n.id)}">Изменить</button><button class="btn" data-remove="notes" data-id="${esc(n.id)}">×</button></div></div></article>`).join(""):'<div class="empty">Пока заметок нет.</div>'}
+
 document.getElementById("dailyNote").value=state.dailyNote||"";
-document.getElementById("dailyNote").addEventListener("input",e=>{state.dailyNote=e.target.value;save()});
-document.getElementById("exportBtn").addEventListener("click",()=>{
- const blob=new Blob([JSON.stringify({version:1,exportedAt:new Date().toISOString(),data:state},null,2)],{type:"application/json"});
- const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="murcie-yearbook-backup.json";a.click();URL.revokeObjectURL(a.href);notify("Резервная копия скачана")
-});
+document.getElementById("dailyNote").addEventListener("input",e=>{state.dailyNote=e.target.value;persist()});
+document.getElementById("exportBtn").addEventListener("click",()=>{const blob=new Blob([JSON.stringify({version:3,data:state},null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="murcie-yearbook-backup.json";a.click();URL.revokeObjectURL(a.href);notify("Резервная копия скачана")});
 document.getElementById("importBtn").addEventListener("click",()=>document.getElementById("importFile").click());
 document.getElementById("importFile").addEventListener("change",async e=>{
  const file=e.target.files?.[0];if(!file)return;
- try{
-  const parsed=JSON.parse(await file.text()),data=parsed.data;
-  if(parsed.version!==1||!data||!Array.isArray(data.tasks)||!Array.isArray(data.orders)||!Array.isArray(data.study)||!Array.isArray(data.finance))throw new Error("Формат файла не распознан");
-  if(!confirm("Импорт заменит текущие данные. Перед продолжением скачай резервную копию, если она нужна. Продолжить?"))return;
-  for(const key of Object.keys(state))delete state[key];
-  Object.assign(state,data);save();location.reload()
- }catch(err){alert("Не удалось импортировать файл: "+err.message)}
+ try{const parsed=JSON.parse(await file.text()),data=parsed.data;if(parsed.version!==3||!data||!Array.isArray(data.tasks)||!Array.isArray(data.subjects)||!Array.isArray(data.personalFinance))throw new Error("Формат или версия файла не поддерживается");if(!confirm("Импорт заменит записи в этом браузере. Продолжить?"))return;localStorage.setItem(KEY,JSON.stringify(data));location.reload()}
+ catch(err){alert("Не удалось импортировать копию: "+err.message)}
  finally{e.target.value=""}
 });
-function renderAll(){
- renderTasks();renderHabits();renderOrders();renderStudy();renderFinance();renderGoals();renderNotes();renderCalendar()
-}
+function renderAll(){renderTasks();renderHabits();renderWater();renderSavings();renderOrders();renderSubjects();renderFinance();renderGoals();renderNotes();renderCalendar()}
+if(!state.activeSubject)state.activeSubject="all";
+document.getElementById("eventDate").value=today.getFullYear()===2027?todayKey:"2027-01-01";
 renderWeek();renderAll();
 })();
 </script>
 </body>
 </html>
+```
